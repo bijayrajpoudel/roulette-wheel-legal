@@ -1,6 +1,6 @@
 # Privacy Policy: Roulette Wheel
 
-**Effective date:** 31 October 2026 · Applies to app version 2.0.0 and later
+**Effective date:** 18 November 2026 · Applies to app version 2.1.0 and later
 
 This privacy policy explains how the Android app **Roulette Wheel** ("the app") handles information.
 The app is made by Bijay Raj Poudel (Nepal), Google Play developer name **Roulette Wheel**.
@@ -10,13 +10,13 @@ Contact: **poudelbijayraj500@gmail.com**
 
 Roulette Wheel is a just-for-fun game. You pick numbers or colors, spin a 3D wheel and see where the ball lands.
 
-- The game uses **virtual coins only**. They have **no money value**.
-- Coins **cannot be bought** with real money, and they **cannot be cashed out**, sold, swapped or exchanged for money, prizes or anything of value.
+- There are **no coins and no money** in the game. Players simply pick and spin to see what hits.
+- Nothing in the app can be bought, and there are **no prizes** of any kind.
 - There are no real-money prizes of any kind.
 
 ## 2. Information the app itself keeps
 
-The app saves your game progress **only on your device**. This includes your coins, level, XP, settings (sound, vibration, wheel type), recent spin results, daily reward days and mission progress.
+The app saves your game progress **only on your device**. This includes your settings (sound, vibration, wheel type), your stats (spins, hits, streaks) and recent spin results.
 
 - This data is **not sent to us** and we cannot see it.
 - There are **no accounts**, no sign-in and no chat.
@@ -25,7 +25,7 @@ The app saves your game progress **only on your device**. This includes your coi
 
 ## 3. Advertising (Google AdMob)
 
-The app shows ads from **Google AdMob**, a service of Google LLC. The ads keep the game free: a banner at the bottom of the screen, and short reward videos that play **only if you choose** to watch one for bonus virtual coins. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK in the app may collect and share some information with Google:
+The app shows ads from **Google AdMob**, a service of Google LLC. The ads keep the game free: a small banner on the game screen. To show ads, measure them and prevent fraud, the Google Mobile Ads SDK in the app may collect and share some information with Google:
 
 | Data | Why |
 |---|---|

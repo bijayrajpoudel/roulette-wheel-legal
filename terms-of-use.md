@@ -6,13 +6,13 @@ These terms apply to the Android app **Roulette Wheel** ("the app"), made by Bij
 
 ## 1. Just for fun
 
-- The app is an entertainment game. It uses **virtual coins only**.
-- Virtual coins have **no money value**. They cannot be bought, sold, cashed out, transferred or exchanged for money, prizes or anything of value.
+- The app is an entertainment game. It has **no coins and no money**: you pick, spin and see what hits.
+- Nothing can be bought, and there are **no prizes** of any kind.
 - Doing well in this game does not mean you would do well in any real-money activity.
 
 ## 2. Your game progress
 
-Coins, levels and other progress are saved only on your device. They can be lost if you uninstall the app, clear its data or change phones. We cannot restore lost progress. We may adjust game balance, such as rewards, levels and missions, in updates.
+Your settings, stats and history are saved only on your device. They can be lost if you uninstall the app, clear its data or change phones. We cannot restore lost data.
 
 ## 3. Ads
 

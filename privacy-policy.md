@@ -1,6 +1,6 @@
 # Privacy Policy: Roulette Wheel
 
-**Effective date:** 26 November 2026 · Applies to app version 2.1.2 and later
+**Effective date:** 23 December 2026 · Applies to app version 2.1.2 and later
 
 This privacy policy explains how the Android app **Roulette Wheel** ("the app") handles information.
 The app is made by Bijay Raj Poudel (Nepal), Google Play developer name **Roulette Wheel**.
@@ -16,12 +16,14 @@ Roulette Wheel is a just-for-fun game. You pick numbers or colors, spin a 3D whe
 
 ## 2. Information the app itself keeps
 
-The app saves your game progress **only on your device**. This includes your settings (sound, vibration, wheel type), your stats (spins, hits, streaks) and recent spin results.
+The app saves your game progress **only on your device**. This includes your settings (sound, music, vibration, wheel type, colors and table look), your stats (spins, hits, streaks, level and badges), recent spin results, number cards, opened gifts, World Tour progress and your Daily 3 Spin picks and scores.
 
 - This data is **not sent to us** and we cannot see it.
 - There are **no accounts**, no sign-in and no chat.
 - We do not ask for your name, email, contacts, photos, files or exact location.
 - Uninstalling the app or clearing its storage deletes this data.
+- If you add the home screen widget, it shows a number for the day and your day streak. Both are worked out or kept on your device. The widget sends nothing.
+- If you share a score or a result, Android opens its own share menu and you choose the app. We do not see what you share or with whom.
 
 ## 3. Advertising (Google AdMob)
 
@@ -48,7 +50,7 @@ The data is encrypted in transit. We (the developer) do not receive it in a form
 
 ### Usage statistics (Google Firebase Analytics)
 
-To understand how the game is played and make it better, the app uses **Google Firebase Analytics**. It records anonymous game events, such as a spin, the wheel type (European or American), the mode (Simple or Table) and whether a pick hit, plus basic device and app details (app version, device model, country from IP address, an app instance ID). It does **not** collect your name, email, contacts or exact location, and this data is **not used to personalize ads**. Google processes it under its own privacy policy: https://policies.google.com/privacy
+To understand how the game is played and make it better, the app uses **Google Firebase Analytics**. It records anonymous game events, such as a spin, the wheel type (European or American), the mode (Simple or Table), whether a pick hit, the looks you choose, gifts opened, number card and World Tour progress, and finishing the Daily 3 Spin, plus basic device and app details (app version, device model, country from IP address, an app instance ID). It does **not** collect your name, email, contacts or exact location, and this data is **not used to personalize ads**. Google processes it under its own privacy policy: https://policies.google.com/privacy
 ## 4. Permissions
 
 | Permission | Why |
